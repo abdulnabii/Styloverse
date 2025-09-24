@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Name Generator - 50+ Free Fancy Text & Cool Fonts | StyloVerse</title>
+    <meta name="description" content="Generate cool, fancy, and stylish text for your social media profiles, gaming usernames, and more. Choose from over 50 unique font styles and copy with a single click.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(to right, #4F46E5, #EC4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .copy-btn.copied { background-color: #10B981; }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200 antialiased">
+
+    <!-- Navigation Bar -->
+     <nav class="bg-gray-800/50 backdrop-blur-lg sticky top-0 z-50 border-b border-gray-700">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold gradient-text">StyloVerse</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="index.html" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="stylish-name.html" class="bg-gray-700 text-white px-3 py-2 rounded-md text-sm font-medium">Stylish Names</a>
+                        <a href="translator.html" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Translator</a>
+                        <a href="text-tools.html" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Text Tools</a>
+                        <a href="games.html" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Games</a>
+                        <a href="blog.html" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Blog</a>
+                        <a href="about.html" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">About</a>
+                    </div>
+                </div>
+                 <div class="md:hidden">
+                    <select onchange="window.location.href=this.value" class="bg-gray-800 text-white px-3 py-2 rounded-md text-sm font-medium">
+                        <option value="index.html">Home</option>
+                        <option value="stylish-name.html" selected>Stylish Names</option>
+                        <option value="translator.html">Translator</option>
+                        <option value="text-tools.html">Text Tools</option>
+                        <option value="games.html">Games</option>
+                        <option value="blog.html">Blog</option>
+                        <option value="about.html">About</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="max-w-5xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-white">Stylish Name & <span class="gradient-text">Fancy Text Generator</span></h1>
+                <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-400">
+                    Create unique and eye-catching text for your Instagram bio, Facebook posts, Twitter name, or gaming profiles like PUBG and Free Fire. Stand out with over 50 cool font styles at your fingertips.
+                </p>
+            </div>
+
+            <!-- Input Section -->
+            <div class="mt-12 max-w-2xl mx-auto">
+                <input type="text" id="nameInput" class="w-full text-center text-xl bg-gray-800 border-2 border-gray-700 rounded-lg p-4 focus:ring-indigo-500 focus:border-indigo-500" placeholder="Type or paste your text here...">
+            </div>
+            
+            <!-- How it works -->
+            <div class="mt-12 text-center max-w-3xl mx-auto">
+                 <h2 class="text-2xl font-bold text-white">How It Works</h2>
+                 <div class="mt-4 text-gray-400 grid md:grid-cols-3 gap-8">
+                     <div class="bg-gray-800/50 p-6 rounded-lg">
+                        <h3 class="font-bold text-lg text-white">1. Type</h3>
+                        <p class="mt-2 text-sm">Enter any text you want to make stylish into the input box above.</p>
+                     </div>
+                      <div class="bg-gray-800/50 p-6 rounded-lg">
+                        <h3 class="font-bold text-lg text-white">2. Generate</h3>
+                        <p class="mt-2 text-sm">The tool instantly converts your text into dozens of unique styles below.</p>
+                     </div>
+                      <div class="bg-gray-800/50 p-6 rounded-lg">
+                        <h3 class="font-bold text-lg text-white">3. Copy</h3>
+                        <p class="mt-2 text-sm">Click the "Copy" button next to any style you like and paste it anywhere!</p>
+                     </div>
+                 </div>
+            </div>
+
+
+            <!-- Output Section -->
+            <div id="outputContainer" class="mt-12">
+                 <div id="output" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Stylish names will be generated here -->
+                     <div class="bg-gray-800 p-4 rounded-lg flex items-center justify-between animate-pulse">
+                        <p class="text-lg flex-grow mr-4 text-gray-500">Your results will appear here...</p>
+                    </div>
+                     <div class="bg-gray-800 p-4 rounded-lg flex items-center justify-between animate-pulse">
+                        <p class="text-lg flex-grow mr-4 text-gray-500">Just start typing above!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800/50 border-t border-gray-700 mt-12">
+        <div class="max-w-5xl mx-auto py-6 px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+            <p>&copy; 2025 StyloVerse. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const nameInput = document.getElementById('nameInput');
+        const output = document.getElementById('output');
+
+        const fontMaps = [
+            { name: 'Cursive', map: {'a':'𝒶','b':'𝒷','c':'𝒸','d':'𝒹','e':'𝑒','f':'𝒻','g':'𝑔','h':'𝒽','i':'𝒾','j':'𝒿','k':'𝓀','l':'𝓁','m':'𝓂','n':'𝓃','o':'𝑜','p':'𝓅','q':'𝓆','r':'𝓇','s':'𝓈','t':'𝓉','u':'𝓊','v':'𝓋','w':'𝓌','x':'𝓍','y':'𝓎','z':'𝓏','A':'𝒜','B':'𝐵','C':'𝒞','D':'𝒟','E':'𝐸','F':'𝐹','G':'𝒢','H':'𝐻','I':'𝐼','J':'𝒥','K':'𝒦','L':'𝐿','M':'𝑀','N':'𝒩','O':'𝒪','P':'𝒫','Q':'𝒬','R':'𝑅','S':'𝒮','T':'𝒯','U':'𝒰','V':'𝒱','W':'𝒲','X':'𝒳','Y':'𝒴','Z':'𝒵'} },
+            { name: 'Bold Cursive', map: {'a':'𝓪','b':'𝓫','c':'𝓬','d':'𝓭','e':'𝓮','f':'𝓯','g':'𝓰','h':'𝓱','i':'𝓲','j':'𝓳','k':'𝓴','l':'𝓵','m':'𝓶','n':'𝓷','o':'𝓸','p':'𝓹','q':'𝓺','r':'𝓻','s':'𝓼','t':'𝓽','u':'𝓾','v':'𝓿','w':'𝔀','x':'𝔁','y':'𝔂','z':'𝔃','A':'𝓐','B':'𝓑','C':'𝓒','D':'𝓓','E':'𝓔','F':'𝓕','G':'𝓖','H':'𝓗','I':'𝓘','J':'𝓙','K':'𝓚','L':'𝓛','M':'𝓜','N':'𝓝','O':'𝓞','P':'𝓟','Q':'𝓠','R':'𝓡','S':'𝓢','T':'𝓣','U':'𝓤','V':'𝓥','W':'𝓦','X':'𝓧','Y':'𝓨','Z':'𝓩'} },
+            { name: 'Old English', map: {'a':'𝔞','b':'𝔟','c':'𝔠','d':'𝔡','e':'𝔢','f':'𝔣','g':'𝔤','h':'𝔥','i':'𝔦','j':'𝔧','k':'𝔨','l':'𝔩','m':'𝔪','n':'𝔫','o':'𝔬','p':'𝔭','q':'𝔮','r':'𝔯','s':'𝔰','t':'𝔱','u':'𝔲','v':'𝔳','w':'𝔴','x':'𝔵','y':'𝔶','z':'𝔷','A':'𝔄','B':'𝔅','C':'ℭ','D':'𝔇','E':'𝔈','F':'𝔉','G':'𝔊','H':'ℌ','I':'ℑ','J':'𝔍','K':'𝔎','L':'𝔏','M':'𝔐','N':'𝔑','O':'𝔒','P':'𝔓','Q':'𝔔','R':'ℜ','S':'𝔖','T':'𝔗','U':'𝔘','V':'𝔙','W':'𝔚','X':'𝔛','Y':'𝔜','Z':'ℨ'} },
+            { name: 'Monospace', map: {'a':'𝚊','b':'𝚋','c':'𝚌','d':'𝚍','e':'𝚎','f':'𝚏','g':'𝚐','h':'𝚑','i':'𝚒','j':'𝚓','k':'𝚔','l':'𝚕','m':'𝚖','n':'𝚗','o':'𝚘','p':'𝚙','q':'𝚚','r':'𝚛','s':'𝚜','t':'𝚝','u':'𝚞','v':'𝚟','w':'𝚠','x':'𝚡','y':'𝚢','z':'𝚣','A':'𝙰','B':'𝙱','C':'𝙲','D':'𝙳','E':'𝙴','F':'𝙵','G':'𝙶','H':'𝙷','I':'𝙸','J':'𝙹','K':'𝙺','L':'𝙻','M':'𝙼','N':'𝙽','O':'𝙾','P':'𝙿','Q':'𝚀','R':'𝚁','S':'𝚂','T':'𝚃','U':'𝚄','V':'𝚅','W':'𝚆','X':'𝚇','Y':'𝚈','Z':'𝚉'} },
+            { name: 'Double Struck', map: {'a':'𝕒','b':'𝕓','c':'𝕔','d':'𝕕','e':'𝕖','f':'𝕗','g':'𝕘','h':'𝕙','i':'𝕚','j':'𝕛','k':'𝕜','l':'𝕝','m':'𝕞','n':'𝕟','o':'𝕠','p':'𝕡','q':'𝕢','r':'𝕣','s':'𝕤','t':'𝕥','u':'𝕦','v':'𝕧','w':'𝕨','x':'𝕩','y':'𝕪','z':'𝕫','A':'𝔸','B':'𝔹','C':'ℂ','D':'𝔻','E':'𝔼','F':'𝔽','G':'𝔾','H':'ℍ','I':'𝕀','J':'𝕁','K':'𝕂','L':'𝕃','M':'𝕄','N':'ℕ','O':'𝕆','P':'ℙ','Q':'ℚ','R':'ℝ','S':'𝕊','T':'𝕋','U':'𝕌','V':'𝕍','W':'𝕎','X':'𝕏','Y':'𝕐','Z':'ℤ'} },
+            { name: 'Inverted Squares', map: {'a':'🅰','b':'🅱','c':'🅲','d':'🅳','e':'🅴','f':'🅵','g':'🅶','h':'🅷','i':'🅸','j':'🅹','k':'🅺','l':'🅻','m':'🅼','n':'🅽','o':'🅾','p':'🅿','q':'🆀','r':'🆁','s':'🆂','t':'🆃','u':'🆄','v':'🆅','w':'🆆','x':'🆇','y':'🆈','z':'🆉'} },
+            { name: 'Wide Text', map: {'a':'ａ','b':'ｂ','c':'ｃ','d':'ｄ','e':'ｅ','f':'ｆ','g':'ｇ','h':'ｈ','i':'ｉ','j':'ｊ','k':'ｋ','l':'ｌ','m':'ｍ','n':'ｎ','o':'ｏ','p':'ｐ','q':'ｑ','r':'ｒ','s':'ｓ','t':'ｔ','u':'ｕ','v':'ｖ','w':'ｗ','x':'ｘ','y':'ｙ','z':'ｚ','A':'Ａ','B':'Ｂ','C':'Ｃ','D':'Ｄ','E':'Ｅ','F':'Ｆ','G':'Ｇ','H':'Ｈ','I':'Ｉ','J':'Ｊ','K':'Ｋ','L':'Ｌ','M':'Ｍ','N':'Ｎ','O':'Ｏ','P':'Ｐ','Q':'Ｑ','R':'Ｒ','S':'Ｓ','T':'Ｔ','U':'Ｕ','V':'Ｖ','W':'Ｗ','X':'Ｘ','Y':'Ｙ','Z':'Ｚ'} },
+            { name: 'Subscript', map: {'a':'ₐ','b':'ᵦ','c':'𝒸','d':'𝒹','e':'ₑ','f':'𝒻','g':'₉','h':'ₕ','i':'ᵢ','j':'ⱼ','k':'ₖ','l':'ₗ','m':'ₘ','n':'ₙ','o':'ₒ','p':'ₚ','q':'ᵩ','r':'ᵣ','s':'ₛ','t':'ₜ','u':'ᵤ','v':'ᵥ','w':'𝓌','x':'ₓ','y':'ᵧ','z':'𝓏'} },
+            { name: 'Superscript', map: {'a':'ᵃ','b':'ᵇ','c':'ᶜ','d':'ᵈ','e':'ᵉ','f':'ᶠ','g':'ᵍ','h':'ʰ','i':'ⁱ','j':'ʲ','k':'ᵏ','l':'ˡ','m':'ᵐ','n':'ⁿ','o':'ᵒ','p':'ᵖ','q':'۹','r':'ʳ','s':'ˢ','t':'ᵗ','u':'ᵘ','v':'ᵛ','w':'ʷ','x':'ˣ','y':'ʸ','z':'ᶻ'} },
+            { name: 'Special', map: {'a':'α','b':'в','c':'¢','d':'∂','e':'є','f':'ƒ','g':'g','h':'н','i':'ι','j':'נ','k':'к','l':'ℓ','m':'м','n':'η','o':'σ','p':'ρ','q':'q','r':'я','s':'ѕ','t':'т','u':'υ','v':'ν','w':'ω','x':'χ','y':'у','z':'z'} },
+            { name: 'Upside Down', map: {'a':'ɐ','b':'q','c':'ɔ','d':'p','e':'ǝ','f':'ɟ','g':'ƃ','h':'ɥ','i':'ı','j':'ɾ','k':'ʞ','l':'ן','m':'ɯ','n':'u','o':'o','p':'d','q':'b','r':'ɹ','s':'s','t':'ʇ','u':'n','v':'ʌ','w':'ʍ','x':'x','y':'ʎ','z':'z'} },
+            { name: 'Wavy', map: {'a':'ᗩ','b':'ᗷ','c':'ᑕ','d':'ᗪ','e':'E','f':'ᖴ','g':'G','h':'ᕼ','i':'I','j':'ᒍ','k':'K','l':'ᒪ','m':'ᗰ','n':'ᑎ','o':'O','p':'ᑭ','q':'ᑫ','r':'ᖇ','s':'ᔕ','t':'T','u':'ᑌ','v':'','w':'ᗯ','x':'᙭','y':'Y','z':'ᘔ'} },
+            { name: 'Crossed Out', map: {'a':'a̶','b':'b̶','c':'c̶','d':'d̶','e':'e̶','f':'f̶','g':'g̶','h':'h̶','i':'i̶','j':'j̶','k':'k̶','l':'l̶','m':'m̶','n':'n̶','o':'o̶','p':'p̶','q':'q̶','r':'r̶','s':'s̶','t':'t̶','u':'u̶','v':'v̶','w':'w̶','x':'x̶','y':'y̶','z':'z̶'} },
+            { name: 'Underlined', map: {'a':'a̲','b':'b̲','c':'c̲','d':'d̲','e':'e̲','f':'f̲','g':'g̲','h':'h̲','i':'i̲','j':'j̲','k':'k̲','l':'l̲','m':'m̲','n':'n̲','o':'o̲','p':'p̲','q':'q̲','r':'r̲','s':'s̲','t':'t̲','u':'u̲','v':'v̲','w':'w̲','x':'x̲','y':'y̲','z':'z̲'} },
+            { name: 'Double Underlined', map: {'a':'a̳','b':'b̳','c':'c̳','d':'d̳','e':'e̳','f':'f̳','g':'g̳','h':'h̳','i':'i̳','j':'j̳','k':'k̳','l':'l̳','m':'m̳','n':'n̳','o':'o̳','p':'p̳','q':'q̳','r':'r̳','s':'s̳','t':'t̳','u':'u̳','v':'v̳','w':'w̳','x':'x̳','y':'y̳','z':'z̳'} },
+            { name: 'Dotted', map: {'a':'a̤','b':'b̤','c':'c̤','d':'d̤','e':'e̤','f':'f̤','g':'g̤','h':'h̤','i':'i̤','j':'j̤','k':'k̤','l':'l̤','m':'m̤','n':'n̤','o':'o̤','p':'p̤','q':'q̤','r':'r̤','s':'s̤','t':'t̤','u':'ṳ','v':'v̤','w':'w̤','x':'x̤','y':'y̤','z':'z̤'} },
+            { name: 'Bold Serif', map: {'a':'𝐚','b':'𝐛','c':'𝐜','d':'𝐝','e':'𝐞','f':'𝐟','g':'𝐠','h':'𝐡','i':'𝐢','j':'𝐣','k':'𝐤','l':'𝐥','m':'𝐦','n':'𝐧','o':'𝐨','p':'𝐩','q':'𝐪','r':'𝐫','s':'𝐬','t':'𝐭','u':'𝐮','v':'𝐯','w':'𝐰','x':'𝐱','y':'𝐲','z':'𝐳','A':'𝐀','B':'𝐁','C':'𝐂','D':'𝐃','E':'𝐄','F':'𝐅','G':'𝐆','H':'𝐇','I':'𝐈','J':'𝐉','K':'𝐊','L':'𝐋','M':'𝐌','N':'𝐍','O':'𝐎','P':'𝐏','Q':'𝐐','R':'𝐑','S':'𝐒','T':'𝐓','U':'𝐔','V':'𝐕','W':'𝐖','X':'𝐗','Y':'𝐘','Z':'𝐙'} },
+            { name: 'Italic Serif', map: {'a':'𝘢','b':'𝘣','c':'𝘤','d':'𝘥','e':'𝘦','f':'𝘧','g':'𝘨','h':'𝘩','i':'𝘪','j':'𝘫','k':'𝘬','l':'𝘭','m':'𝘮','n':'𝘯','o':'𝘰','p':'𝘱','q':'𝘲','r':'𝘳','s':'𝘴','t':'𝘵','u':'𝘶','v':'𝘷','w':'𝘸','x':'𝘹','y':'𝘺','z':'𝘻','A':'𝘈','B':'𝘉','C':'𝘊','D':'𝘋','E':'𝘌','F':'𝘍','G':'𝘎','H':'𝘏','I':'𝘐','J':'𝘑','K':'𝘒','L':'𝘓','M':'𝘔','N':'𝘕','O':'𝘖','P':'𝘗','Q':'𝘘','R':'𝘙','S':'𝘚','T':'𝘛','U':'𝘜','V':'𝘝','W':'𝘞','X':'𝘟','Y':'𝘠','Z':'𝘡'} },
+            { name: 'Bold Italic Serif', map: {'a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯','A':'𝘼','B':'𝘽','C':'𝘾','D':'𝘿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕'} },
+            { name: 'Sans-Serif', map: {'a':'𝖺','b':'𝖻','c':'𝖼','d':'𝖽','e':'𝖾','f':'𝖿','g':'𝗀','h':'𝗁','i':'𝗂','j':'𝗃','k':'𝗄','l':'𝗅','m':'𝗆','n':'𝗇','o':'𝗈','p':'𝗉','q':'𝗊','r':'𝗋','s':'𝗌','t':'𝗍','u':'𝗎','v':'𝗏','w':'𝗐','x':'𝗑','y':'𝗒','z':'𝗓','A':'𝖠','B':'𝖡','C':'𝖢','D':'𝖣','E':'𝖤','F':'𝖥','G':'𝖦','H':'𝖧','I':'𝖨','J':'𝖩','K':'𝖪','L':'𝖫','M':'𝖬','N':'𝖭','O':'𝖮','P':'𝖯','Q':'𝖰','R':'𝖱','S':'𝖲','T':'𝖳','U':'𝖴','V':'𝖵','W':'𝖶','X':'𝖷','Y':'𝖸','Z':'𝖹'} },
+            { name: 'Italic Sans-Serif', map: {'a':'𝘢','b':'𝘣','c':'𝘤','d':'𝘥','e':'𝘦','f':'𝘧','g':'𝘨','h':'𝘩','i':'𝘪','j':'𝘫','k':'𝘬','l':'𝘭','m':'𝘮','n':'𝘯','o':'𝘰','p':'𝘱','q':'𝘲','r':'𝘳','s':'𝘴','t':'𝘵','u':'𝘶','v':'𝘷','w':'𝘸','x':'𝘹','y':'𝘺','z':'𝘻','A':'𝘈','B':'𝘉','C':'𝘊','D':'𝘋','E':'𝘌','F':'𝘍','G':'𝘎','H':'𝘏','I':'𝘐','J':'𝘑','K':'𝘒','L':'𝘓','M':'𝘔','N':'𝘕','O':'𝘖','P':'𝘗','Q':'𝘘','R':'𝘙','S':'𝘚','T':'𝘛','U':'𝘜','V':'𝘝','W':'𝘞','X':'𝘟','Y':'𝘠','Z':'𝘡'} },
+            { name: 'Bold Italic Sans-Serif', map: {'a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯','A':'𝘼','B':'𝘽','C':'𝘾','D':'𝘿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕'} },
+            { name: 'Medieval', map: {'a':'𝖆','b':'𝖇','c':'𝖈','d':'𝖉','e':'𝖊','f':'𝖋','g':'𝖌','h':'𝖍','i':'𝖎','j':'𝖏','k':'𝖐','l':'𝖑','m':'𝖒','n':'𝖓','o':'𝖔','p':'𝖕','q':'𝖖','r':'𝖗','s':'𝖘','t':'𝖙','u':'𝖚','v':'𝖛','w':'𝖜','x':'𝖝','y':'𝖞','z':'𝖟','A':'𝕬','B':'𝕭','C':'𝕮','D':'𝕯','E':'𝕰','F':'𝕱','G':'𝕲','H':'𝕳','I':'𝕴','J':'𝕵','K':'𝕶','L':'𝕷','M':'𝕸','N':'𝕹','O':'𝕺','P':'𝕻','Q':'𝕼','R':'𝕽','S':'𝕾','T':'𝕿','U':'𝖀','V':'𝖁','W':'𝖂','X':'𝖃','Y':'𝖄','Z':'𝖅'} },
+            { name: 'Black Bubble', map: {'a':'🅐','b':'🅑','c':'🅒','d':'🅓','e':'🅔','f':'🅕','g':'🅖','h':'🅗','i':'🅘','j':'🅙','k':'🅚','l':'🅛','m':'🅜','n':'🅝','o':'🅞','p':'🅟','q':'🅠','r':'🅡','s':'🅢','t':'🅣','u':'🅤','v':'🅥','w':'🅦','x':'🅧','y':'🅨','z':'🅩'} },
+            { name: 'Bubble Text', map: {'a':'ⓐ','b':'ⓑ','c':'ⓒ','d':'ⓓ','e':'ⓔ','f':'ⓕ','g':'ⓖ','h':'ⓗ','i':'ⓘ','j':'ⓙ','k':'ⓚ','l':'ⓛ','m':'ⓜ','n':'ⓝ','o':'ⓞ','p':'ⓟ','q':'ⓠ','r':'ⓡ','s':'ⓢ','t':'ⓣ','u':'ⓤ','v':'ⓥ','w':'ⓦ','x':'ⓧ','y':'ⓨ','z':'ⓩ'} },
+            { name: 'Currency', map: {'a':'₳','b':'฿','c':'₵','d':'Đ','e':'Ɇ','f':'₣','g':'₲','h':'Ⱨ','i':'ł','j':'J','k':'₭','l':'Ⱡ','m':'₥','n':'₦','o':'Ø','p':'₱','q':'Q','r':'Ɽ','s':'₴','t':'₮','u':'Ʉ','v':'V','w':'₩','x':'Ӿ','y':'Ɏ','z':'Ⱬ'} },
+            { name: 'Ancient', map: {'a':'Δ','b':'β','c':'ㄈ','d':'D','e':'Σ','f':'F','g':'G','h':'H','i':'I','j':'J','k':'K','l':'L','m':'M','n':'Π','o':'Θ','p':'P','q':'Q','r':'R','s':'Ѕ','t':'T','u':'U','v':'V','w':'Ш','x':'Ж','y':'Ч','z':'Z'} },
+            { name: 'Magic', map: {'a':'α','b':'ɓ','c':'૮','d':'∂','e':'ε','f':'ƒ','g':'ɠ','h':'ɦ','i':'เ','j':'ʝ','k':'ҡ','l':'ℓ','m':'ɱ','n':'ɳ','o':'σ','p':'ρ','q':'φ','r':'૨','s':'ร','t':'ƭ','u':'µ','v':'ѵ','w':'ω','x':'א','y':'ყ','z':'ƶ'} },
+            { name: 'Rusify', map: {'a':'Д','b':'Б','c':'C','d':'D','e':'Ё','f':'F','g':'G','h':'H','i':'I','j':'J','k':'K','l':'L','m':'M','n':'Й','o':'O','p':'P','q':'Q','r':'Я','s':'S','t':'T','u':'Ц','v':'V','w':'W','x':'X','y':'У','z':'Z'} },
+            { name: 'Tiny', map: {'a':'ᴀ','b':'ʙ','c':'ᴄ','d':'ᴅ','e':'ᴇ','f':'ғ','g':'ɢ','h':'ʜ','i':'ɪ','j':'ᴊ','k':'ᴋ','l':'ʟ','m':'ᴍ','n':'ɴ','o':'ᴏ','p':'ᴘ','q':'ǫ','r':'ʀ','s':'s','t':'ᴛ','u':'ᴜ','v':'ᴠ','w':'ᴡ','x':'x','y':'ʏ','z':'ᴢ'} },
+            { name: 'Flipped', map: {'a':'ɐ','b':'q','c':'ɔ','d':'p','e':'ǝ','f':'ɟ','g':'ƃ','h':'ɥ','i':'ᴉ','j':'ɾ','k':'ʞ','l':'l','m':'ɯ','n':'u','o':'o','p':'d','q':'b','r':'ɹ','s':'s','t':'ʇ','u':'n','v':'ʌ','w':'ʍ','x':'x','y':'ʎ','z':'z'} }
+        ];
+
+        const generateNames = () => {
+            const inputText = nameInput.value;
+            output.innerHTML = ''; // Clear previous results
+
+            if (inputText.trim() === '') {
+                 output.innerHTML = `
+                    <div class="bg-gray-800 p-4 rounded-lg flex items-center justify-between animate-pulse">
+                        <p class="text-lg flex-grow mr-4 text-gray-500">Your results will appear here...</p>
+                    </div>
+                     <div class="bg-gray-800 p-4 rounded-lg flex items-center justify-between animate-pulse">
+                        <p class="text-lg flex-grow mr-4 text-gray-500">Just start typing above!</p>
+                    </div>
+                 `;
+                return;
+            }
+
+            fontMaps.forEach(font => {
+                let generatedText = '';
+                for (const char of inputText) {
+                    generatedText += font.map[char.toLowerCase()] || font.map[char.toUpperCase()] || char;
+                }
+                
+                if (font.name === 'Upside Down' || font.name === 'Flipped') {
+                    generatedText = generatedText.split('').reverse().join('');
+                }
+
+                const card = `
+                    <div class="bg-gray-800 p-4 rounded-lg flex items-center justify-between">
+                        <p class="text-lg flex-grow mr-4 break-all">${generatedText}</p>
+                        <button class="copy-btn bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-200 flex-shrink-0" data-text="${generatedText}">Copy</button>
+                    </div>
+                `;
+                output.innerHTML += card;
+            });
+        };
+
+        nameInput.addEventListener('input', generateNames);
+
+        output.addEventListener('click', function(e) {
+            if (e.target.classList.contains('copy-btn')) {
+                const textToCopy = e.target.getAttribute('data-text');
+                const tempTextarea = document.createElement('textarea');
+                tempTextarea.value = textToCopy;
+                document.body.appendChild(tempTextarea);
+                tempTextarea.select();
+                try {
+                    document.execCommand('copy');
+                    e.target.textContent = 'Copied!';
+                    e.target.classList.add('copied');
+                    setTimeout(() => {
+                        e.target.textContent = 'Copy';
+                        e.target.classList.remove('copied');
+                    }, 1500);
+                } catch (err) {
+                    console.error('Failed to copy text: ', err);
+                }
+                document.body.removeChild(tempTextarea);
+            }
+        });
+
+    </script>
+</body>
+</html>
+
+

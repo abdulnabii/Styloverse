@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About StyloVerse - Our Mission and Tools</title>
+    <meta name="description" content="Learn more about StyloVerse, the free online toolkit for text styling, language translation, and word games. Discover our mission and the developer behind the project.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(to right, #4F46E5, #EC4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-link {
+            transition: all 0.2s ease-in-out;
+            padding-bottom: 4px; /* Creates space for the border */
+            border-bottom: 2px solid transparent;
+        }
+        .nav-link:hover {
+            border-bottom-color: #818CF8; /* indigo-400 */
+            color: #E5E7EB; /* gray-200 */
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200 antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-gray-800/50 backdrop-blur-lg sticky top-0 z-50 border-b border-gray-700">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold gradient-text">StyloVerse</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link text-gray-300 text-sm font-medium">Home</a>
+                        <a href="stylish-name.html" class="nav-link text-gray-300 text-sm font-medium">Stylish Names</a>
+                        <a href="translator.html" class="nav-link text-gray-300 text-sm font-medium">Translator</a>
+                        <a href="text-tools.html" class="nav-link text-gray-300 text-sm font-medium">Text Tools</a>
+                        <a href="games.html" class="nav-link text-gray-300 text-sm font-medium">Games</a>
+                        <a href="blog.html" class="nav-link text-gray-300 text-sm font-medium">Blog</a>
+                        <a href="about.html" class="nav-link text-indigo-400 text-sm font-semibold">About</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <select onchange="window.location.href=this.value" class="bg-gray-800 text-white px-3 py-2 rounded-md text-sm font-medium">
+                        <option value="index.html">Home</option>
+                        <option value="stylish-name.html">Stylish Names</option>
+                        <option value="translator.html">Translator</option>
+                        <option value="text-tools.html">Text Tools</option>
+                        <option value="games.html">Games</option>
+                        <option value="blog.html">Blog</option>
+                        <option value="about.html" selected>About</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="max-w-4xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-white">About <span class="gradient-text">StyloVerse</span></h1>
+                <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-400">
+                    StyloVerse was created with a simple goal: to build a free, fast, and easy-to-use online toolkit for everyone. Whether you're a content creator looking for stylish fonts, a student needing to translate a phrase, or just someone looking for a fun word game, our universe of tools is here to help.
+                </p>
+            </div>
+
+            <div class="mt-12 text-left bg-gray-800/50 p-8 rounded-lg border border-gray-700">
+                <h2 class="text-2xl font-bold text-white">Our Philosophy</h2>
+                <p class="mt-4 text-gray-400">We believe that powerful tools shouldn't be complicated. Every feature on StyloVerse is designed to be intuitive and accessible on any device. We are committed to keeping our tools free and continuously improving them based on user feedback. Our focus is on utility, performance, and a clean user experience without intrusive ads or clutter.</p>
+            </div>
+            
+            <!-- About the Developer Section -->
+            <div class="mt-16 pt-12 border-t border-gray-700 text-center">
+                <h2 class="text-3xl font-extrabold text-white">About the <span class="gradient-text">Developer</span></h2>
+                <img class="w-32 h-32 rounded-full mx-auto mt-8 border-4 border-gray-700 shadow-lg" src="https://placehold.co/200x200/1F2937/E5E7EB?text=Dev" alt="Developer profile picture">
+                <h3 class="mt-4 text-2xl font-bold text-white">Alex Doe</h3>
+                <p class="mt-2 text-indigo-400">Full-Stack Web Developer</p>
+                <p class="mt-4 max-w-2xl mx-auto text-gray-400">
+                    Hi, I'm Alex, the creator of StyloVerse. I'm passionate about building clean, useful, and engaging web applications with modern technologies. This project was born from a desire to create a simple yet powerful toolkit for everyday text manipulation and fun. When I'm not coding, I enjoy exploring new coffee shops and playing strategy games.
+                </p>
+                <div class="mt-6 flex justify-center space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white" title="GitHub">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white" title="LinkedIn">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800/50 border-t border-gray-700 mt-12">
+        <div class="max-w-5xl mx-auto py-6 px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+            <p>&copy; 2025 StyloVerse. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
